@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ title ?? site:name }}</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'warehouse-blue': '#1e40af',
+                        'warehouse-yellow': '#fbbf24',
+                        'warehouse-gray': '#f3f4f6',
+                        'warehouse-dark': '#1f2937',
+                        'warehouse-green': '#10b981'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-white">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-sm border-b">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <div class="text-2xl font-bold text-warehouse-blue">
+                        {{ site:company_name ?? 'EJ Global' }}
+                    </div>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#" class="text-gray-700 hover:text-warehouse-blue">Services</a>
+                    <a href="#" class="text-gray-700 hover:text-warehouse-blue">Solutions</a>
+                    <a href="#" class="text-gray-700 hover:text-warehouse-blue">About</a>
+                    <a href="#" class="text-gray-700 hover:text-warehouse-blue">Contact</a>
+                </div>
+                <button class="bg-warehouse-blue text-white px-4 py-2 rounded-lg hover:bg-blue-700">
+                    Get Quote
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        {{ template_content }}
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-warehouse-dark text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">{{ site:company_name ?? 'EJ Global' }}</h3>
+                    <p class="text-gray-300">{{ site:company_description ?? 'Intelligent storage solutions for modern supply chains.' }}</p>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Services</h4>
+                    <ul class="space-y-2 text-gray-300">
+                        <li><a href="#" class="hover:text-white">Warehouse Management</a></li>
+                        <li><a href="#" class="hover:text-white">Storage Solutions</a></li>
+                        <li><a href="#" class="hover:text-white">Logistics</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Company</h4>
+                    <ul class="space-y-2 text-gray-300">
+                        <li><a href="#" class="hover:text-white">About Us</a></li>
+                        <li><a href="#" class="hover:text-white">Careers</a></li>
+                        <li><a href="#" class="hover:text-white">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Contact</h4>
+                    <p class="text-gray-300">{{ site:contact_email ?? 'info@ejglobal.com' }}</p>
+                    <p class="text-gray-300">{{ site:contact_phone ?? '+1 (555) 123-4567' }}</p>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-300">
+                <p>&copy; {{ now format="Y" }} {{ site:company_name ?? 'EJ Global' }}. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

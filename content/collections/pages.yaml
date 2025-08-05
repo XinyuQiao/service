@@ -1,0 +1,12 @@
+title: Pages
+route: '{slug}'
+layout: default
+blueprints:
+  - page
+  - home
+mount: /
+structure:
+  root: true
+  tree:
+    -
+      entry: home
