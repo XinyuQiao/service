@@ -1,0 +1,31 @@
+title: Site Settings
+sections:
+  main:
+    display: Main
+    fields:
+      - 
+        handle: company_name
+        field:
+          type: text
+          display: 'Company Name'
+          instructions: 'The name of your company'
+          required: true
+      - 
+        handle: company_description
+        field:
+          type: textarea
+          display: 'Company Description'
+          instructions: 'A brief description of your company'
+      - 
+        handle: contact_email
+        field:
+          type: text
+          display: 'Contact Email'
+          instructions: 'Primary contact email address'
+          input_type: email
+      - 
+        handle: contact_phone
+        field:
+          type: text
+          display: 'Contact Phone'
+          instructions: 'Primary contact phone number'

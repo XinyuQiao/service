@@ -1,0 +1,17 @@
+title: Page
+sections:
+  main:
+    display: Main
+    fields:
+      - 
+        handle: title
+        field:
+          type: text
+          display: Title
+          required: true
+      - 
+        handle: content
+        field:
+          type: markdown
+          display: Content
+          localizable: true

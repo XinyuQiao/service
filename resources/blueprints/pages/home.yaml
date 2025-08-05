@@ -1,0 +1,278 @@
+title: Homepage
+sections:
+  hero:
+    display: 'Hero Section'
+    fields:
+      - 
+        handle: hero_subtitle
+        field:
+          type: text
+          display: 'Hero Subtitle'
+          instructions: 'Small text above the main title'
+      - 
+        handle: hero_title
+        field:
+          type: textarea
+          display: 'Hero Title'
+          instructions: 'Main headline text'
+          required: true
+      - 
+        handle: hero_description
+        field:
+          type: textarea
+          display: 'Hero Description'
+          instructions: 'Description text below the title'
+      - 
+        handle: hero_cta_primary
+        field:
+          type: text
+          display: 'Primary CTA Button'
+          instructions: 'Text for the primary call-to-action button'
+      - 
+        handle: hero_cta_secondary
+        field:
+          type: text
+          display: 'Secondary CTA Button'
+          instructions: 'Text for the secondary call-to-action button'
+      - 
+        handle: hero_background_image
+        field:
+          type: assets
+          display: 'Hero Background Image'
+          instructions: 'Background image for the hero section'
+          container: assets
+          max_files: 1
+
+  ecosystem:
+    display: 'Smart Warehousing Ecosystem'
+    fields:
+      - 
+        handle: ecosystem_title
+        field:
+          type: text
+          display: 'Ecosystem Title'
+          instructions: 'Title for the ecosystem section'
+      - 
+        handle: ecosystem_description
+        field:
+          type: textarea
+          display: 'Ecosystem Description'
+          instructions: 'Description for the ecosystem section'
+      - 
+        handle: ecosystem_features
+        field:
+          type: replicator
+          display: 'Ecosystem Features'
+          instructions: 'Features of the smart warehousing ecosystem'
+          sets:
+            feature:
+              display: Feature
+              fields:
+                - 
+                  handle: title
+                  field:
+                    type: text
+                    display: Title
+                    required: true
+                - 
+                  handle: description
+                  field:
+                    type: textarea
+                    display: Description
+                - 
+                  handle: icon
+                  field:
+                    type: assets
+                    display: Icon
+                    container: assets
+                    max_files: 1
+
+  sustainability:
+    display: 'Sustainable Infrastructure'
+    fields:
+      - 
+        handle: sustainability_title
+        field:
+          type: text
+          display: 'Sustainability Title'
+      - 
+        handle: carbon_negative_title
+        field:
+          type: text
+          display: 'Carbon-Negative Title'
+      - 
+        handle: carbon_negative_features
+        field:
+          type: replicator
+          display: 'Carbon-Negative Features'
+          sets:
+            feature:
+              display: Feature
+              fields:
+                - 
+                  handle: description
+                  field:
+                    type: textarea
+                    display: Description
+      - 
+        handle: carbon_negative_image
+        field:
+          type: assets
+          display: 'Carbon-Negative Image'
+          container: assets
+          max_files: 1
+      - 
+        handle: closed_loop_title
+        field:
+          type: text
+          display: 'Closed-Loop Title'
+      - 
+        handle: closed_loop_features
+        field:
+          type: replicator
+          display: 'Closed-Loop Features'
+          sets:
+            feature:
+              display: Feature
+              fields:
+                - 
+                  handle: description
+                  field:
+                    type: textarea
+                    display: Description
+      - 
+        handle: closed_loop_image
+        field:
+          type: assets
+          display: 'Closed-Loop Image'
+          container: assets
+          max_files: 1
+      - 
+        handle: zero_waste_title
+        field:
+          type: text
+          display: 'Zero-Waste Title'
+      - 
+        handle: zero_waste_features
+        field:
+          type: replicator
+          display: 'Zero-Waste Features'
+          sets:
+            feature:
+              display: Feature
+              fields:
+                - 
+                  handle: description
+                  field:
+                    type: textarea
+                    display: Description
+      - 
+        handle: zero_waste_image
+        field:
+          type: assets
+          display: 'Zero-Waste Image'
+          container: assets
+          max_files: 1
+
+  testimonial:
+    display: 'Testimonial Section'
+    fields:
+      - 
+        handle: testimonial_quote
+        field:
+          type: textarea
+          display: 'Testimonial Quote'
+          instructions: 'The testimonial quote text'
+      - 
+        handle: testimonial_author
+        field:
+          type: text
+          display: 'Testimonial Author'
+          instructions: 'Name of the person giving the testimonial'
+      - 
+        handle: testimonial_position
+        field:
+          type: text
+          display: 'Testimonial Position'
+          instructions: 'Job title or position of the testimonial author'
+
+  engineering:
+    display: 'Engineering Resilience'
+    fields:
+      - 
+        handle: engineering_title
+        field:
+          type: textarea
+          display: 'Engineering Title'
+      - 
+        handle: engineering_description
+        field:
+          type: textarea
+          display: 'Engineering Description'
+      - 
+        handle: engineering_image
+        field:
+          type: assets
+          display: 'Engineering Image'
+          container: assets
+          max_files: 1
+
+  partnership:
+    display: 'Partnership Section'
+    fields:
+      - 
+        handle: partnership_title
+        field:
+          type: text
+          display: 'Partnership Title'
+      - 
+        handle: partnership_benefits
+        field:
+          type: replicator
+          display: 'Partnership Benefits'
+          sets:
+            benefit:
+              display: Benefit
+              fields:
+                - 
+                  handle: title
+                  field:
+                    type: text
+                    display: Title
+                    required: true
+                - 
+                  handle: description
+                  field:
+                    type: textarea
+                    display: Description
+                - 
+                  handle: icon
+                  field:
+                    type: assets
+                    display: Icon
+                    container: assets
+                    max_files: 1
+
+  cta:
+    display: 'Call to Action'
+    fields:
+      - 
+        handle: cta_title
+        field:
+          type: text
+          display: 'CTA Title'
+      - 
+        handle: cta_description
+        field:
+          type: textarea
+          display: 'CTA Description'
+      - 
+        handle: cta_primary
+        field:
+          type: text
+          display: 'Primary CTA Button'
+      - 
+        handle: cta_secondary
+        field:
+          type: text
+          display: 'Secondary CTA Button'
